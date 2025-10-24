@@ -1,0 +1,8 @@
+C:\Users\DELL\source\repos\controlStructureAssign\controlStructureAssign\bin\Debug\controlStructureAssign.exe.config
+C:\Users\DELL\source\repos\controlStructureAssign\controlStructureAssign\bin\Debug\controlStructureAssign.exe
+C:\Users\DELL\source\repos\controlStructureAssign\controlStructureAssign\bin\Debug\controlStructureAssign.pdb
+C:\Users\DELL\source\repos\controlStructureAssign\controlStructureAssign\obj\Debug\controlStructureAssign.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\controlStructureAssign\controlStructureAssign\obj\Debug\controlStructureAssign.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\controlStructureAssign\controlStructureAssign\obj\Debug\controlStructureAssign.exe
+C:\Users\DELL\source\repos\controlStructureAssign\controlStructureAssign\obj\Debug\controlStructureAssign.pdb
+C:\Users\DELL\source\repos\controlStructureAssign\controlStructureAssign\obj\Debug\controlStructureAssign.exe.config
